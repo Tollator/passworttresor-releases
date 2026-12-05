@@ -1,0 +1,27 @@
+name: Feature Request / Idee
+description: Eine neue Funktion oder Verbesserung vorschlagen
+title: "[Feature] "
+labels: ["enhancement", "triage"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Plattform
+      options:
+        - Alle Plattformen
+        - Windows 11
+        - Android
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Welches Problem soll gelöst werden?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Vorschlag / gewünschtes Verhalten
+    validations:
+      required: true
